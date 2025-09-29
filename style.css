@@ -1,0 +1,10 @@
+@font-face {
+    font-family:om ;
+    src: url(./NeueMachina-Light_gwWCZxVuQl.ttf);
+}
+
+h1{
+    color: azure;
+    background-color: aqua;
+    font-family:om;
+}
